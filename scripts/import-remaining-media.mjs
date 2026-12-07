@@ -44,6 +44,7 @@ const report = {
   existing: 0,
   deferred: [],
   failures: [],
+  unavailable: [],
   ratings: { found: 0, updated: 0, missing: [] },
   images: { downloaded: 0, reused: 0, skipped: [] },
   files: [],
@@ -212,6 +213,20 @@ function canonicalUrl(value) {
     return result
   } catch {
     return value
+  }
+}
+
+// Wekelijks worden ook al geïmporteerde artikelen opnieuw opgehaald (voor sterren en datums).
+// Is zo'n bronpagina even onbereikbaar, bijvoorbeeld een 404 van één DPG-edge, dan staat het
+// artikel nog gewoon op de site; dat is een waarschuwing, geen reden om de import te laten falen.
+async function recordFailure(source, url, error) {
+  const entry = { source, url, reason: error.message }
+  const known = (await inventory()).some((record) => record.sourceUrl === canonicalUrl(url))
+  if (known) {
+    report.unavailable.push(entry)
+    console.warn(`bestaand artikel niet bijgewerkt (${error.message}): ${url}`)
+  } else {
+    report.failures.push(entry)
   }
 }
 
@@ -730,7 +745,7 @@ async function importKidsweek() {
       const written = await writeArticle({ item, parsed, sourceSlug: "kidsweek", linkUrl: url })
       if (written === "created") report.imported.kidsweek += 1
     } catch (error) {
-      report.failures.push({ source: "Kidsweek", url, reason: error.message })
+      await recordFailure("Kidsweek", url, error)
     }
   }
 }
@@ -803,7 +818,7 @@ async function importUnpause() {
       const written = await writeArticle({ item, parsed, sourceSlug: "unpause", linkUrl: url })
       if (written) report.imported.unpause += 1
     } catch (error) {
-      report.failures.push({ source: "Unpause", url, reason: error.message })
+      await recordFailure("Unpause", url, error)
     }
   }
 }
