@@ -40,3 +40,13 @@
   .footer__sidebar { text-align: right; }
   .footer__sidebar .footer__list { justify-content: flex-end; }
 }
+
+/* Links in zwart (wit in donkere modus) in plaats van het blauw van het thema, ook bij
+   hover. In lopende tekst zijn ze onderstreept, zodat ze als link herkenbaar blijven. */
+.theme--light a:hover, .theme--light .post__content a, .theme--light .archive__list-title:hover, #TableOfContents li a { color: #000; }
+.theme--dark a:hover, .theme--dark .post__content a, .theme--dark .archive__list-title:hover, .theme--dark #TableOfContents li a { color: #fff; }
+.post__content a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.post__content a:hover { text-decoration-thickness: 2px; }
+.post__content .titellijst__titel { text-decoration: none; }
+.post__content .titellijst__titel:hover { text-decoration: underline; }
+.post__content .titellijst__meta a { color: inherit; text-decoration: none; }
