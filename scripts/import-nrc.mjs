@@ -305,11 +305,29 @@ const turndown = new TurndownService({
   strongDelimiter: "**",
 })
 turndown.use(gfm)
+// NRC zet een <br> soms binnen de opmaak (<strong>Titel<br></strong>Tekst). Turndown maakt
+// daar "**Titel\n**Tekst" van; Markdown sluit de opmaak dan niet en toont de sterretjes.
+for (const [name, filter, delimiter] of [
+  ["strong", ["strong", "b"], "strongDelimiter"],
+  ["emphasis", ["em", "i"], "emDelimiter"],
+]) {
+  turndown.addRule(name, {
+    filter,
+    replacement(content, _node, options) {
+      const [, before, text, after] = content.match(/^(\s*)([\s\S]*?)(\s*)$/)
+      if (!text) return `${before}${after}`
+      return `${before}${options[delimiter]}${text}${options[delimiter]}${after}`
+    },
+  })
+}
 turndown.addRule("nrcEmbed", {
   filter: ["dmt-youtube", "dmt-vimeo", "dmt-soundcloud"],
   replacement(content, node) {
-    const href = node.querySelector("a")?.getAttribute("href")
-    return href ? `\n\n[Bekijk ingesloten media](${href})\n\n` : content
+    // De link staat in een <a>, of als kale URL in de tekst van het element.
+    const href = (node.querySelector("a")?.getAttribute("href") || node.textContent)
+      .trim()
+      .replace(/^\/\//, "https://")
+    return /^https?:\/\/\S+$/.test(href) ? `\n\n[Bekijk ingesloten media](${href})\n\n` : content
   },
 })
 

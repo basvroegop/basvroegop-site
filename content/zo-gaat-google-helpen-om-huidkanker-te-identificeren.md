@@ -24,8 +24,8 @@ De app Derm Assist zou inmiddels op Europees niveau al zijn goedgekeurd om medis
 
 De techreus waarschuwt op zijn blog wel: ,,Dit is niet bedoeld ter vervanging van een medisch advies, want vaak heb je een arts nodig om de situatie te beoordelen.” Derm Assist zou bedoeld zijn ter aanvulling van bestaande middelen. Door een verdachte plek met de app te onderzoeken, zou je sneller weten wat er wellicht aan de hand is.
 
-**Hoe werkt het?
-**Derm Assist is een app die de camera van een smartphone gebruikt. Je maakt een foto van het bultje in kwestie, waarbij de software waarschuwt of je wel genoeg huid in beeld brengt en of alles goed scherp is.
+**Hoe werkt het?**
+Derm Assist is een app die de camera van een smartphone gebruikt. Je maakt een foto van het bultje in kwestie, waarbij de software waarschuwt of je wel genoeg huid in beeld brengt en of alles goed scherp is.
 
 Na het nemen van de foto vul je een korte vragenlijst in. Jeukt het? Begint het soms met bloeden? En hoe lang zit het er eigenlijk al? Op basis van die foto en je antwoorden kan Google proberen een diagnose te stellen.
 
@@ -35,15 +35,15 @@ Dat doet de app trouwens alleen als hij zeker is van zijn conclusie. Bestaat er 
 
 Zo werkt Derm Assist van Google. © Google
 
-**Waarom kan Google dit ineens?
-**Google gebruikt bij Derm Assist kunstmatige intelligentie. Een computer heeft een gigantische hoeveelheid foto’s en informatie over huidproblemen bekeken, waardoor hij heeft geleerd om ieder specifiek probleem zo goed mogelijk te herkennen.
+**Waarom kan Google dit ineens?**
+Google gebruikt bij Derm Assist kunstmatige intelligentie. Een computer heeft een gigantische hoeveelheid foto’s en informatie over huidproblemen bekeken, waardoor hij heeft geleerd om ieder specifiek probleem zo goed mogelijk te herkennen.
 
 In feite wordt jouw informatie vervolgens voorgelegd aan dezelfde kunstmatige intelligentie, die op basis van eerdere onderzoeken een nieuwe conclusie trekt.
 
 Steeds meer software van Google werkt op deze manier. Zo leert de stemassistent van het bedrijf bijvoorbeeld om woorden beter te herkennen door uitspraken van anderen te analyseren.
 
-**Zit dat qua privacy wel goed, als Google ineens foto's van mijn moedervlekken heeft?
-**Dat klinkt inderdaad wel spannend. In theorie weet de techreus ineens iets heel intiems van je: of je misschien last hebt van een medisch probleem. Het bedrijf belooft echter dat je gegevens niet zomaar worden verzameld en verwerkt. Je zult dus na het identificeren van eczeem ook niet ineens reclame zien voor een zalfje.
+**Zit dat qua privacy wel goed, als Google ineens foto's van mijn moedervlekken heeft?**
+Dat klinkt inderdaad wel spannend. In theorie weet de techreus ineens iets heel intiems van je: of je misschien last hebt van een medisch probleem. Het bedrijf belooft echter dat je gegevens niet zomaar worden verzameld en verwerkt. Je zult dus na het identificeren van eczeem ook niet ineens reclame zien voor een zalfje.
 
 Je kunt er wel voor kiezen om je gegevens te doneren aan het bedrijf, maar dan worden ze alleen gebruikt om de kunstmatige intelligentie te verbeteren. In feite is jouw foto dan één extra om het herkenningsalgoritme nog iets slimmer mee te maken.
 

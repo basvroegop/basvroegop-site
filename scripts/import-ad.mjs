@@ -68,6 +68,21 @@ const turndown = new TurndownService({
   strongDelimiter: "**",
 })
 turndown.use(gfm)
+// AD zet een <br> soms binnen de opmaak (<strong>Kop<br></strong>Tekst). Turndown maakt
+// daar "**Kop\n**Tekst" van; Markdown sluit de opmaak dan niet en toont de sterretjes.
+for (const [name, filter, delimiter] of [
+  ["strong", ["strong", "b"], "strongDelimiter"],
+  ["emphasis", ["em", "i"], "emDelimiter"],
+]) {
+  turndown.addRule(name, {
+    filter,
+    replacement(content, _node, options) {
+      const [, before, text, after] = content.match(/^(\s*)([\s\S]*?)(\s*)$/)
+      if (!text) return `${before}${after}`
+      return `${before}${options[delimiter]}${text}${options[delimiter]}${after}`
+    },
+  })
+}
 turndown.addRule("figure", {
   filter: "figure",
   replacement(content) {

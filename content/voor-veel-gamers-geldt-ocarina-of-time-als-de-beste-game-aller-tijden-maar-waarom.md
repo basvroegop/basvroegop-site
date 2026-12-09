@@ -25,7 +25,7 @@ _Ocarina of Time_ liet je niet naar een sprookje kijken, maar erin rondlopen –
 
 Het was het vijfde deel in Nintendo’s Zelda-reeks, die ooit werd bedacht door _Super Mario_\-maker Shigeru Miyamoto. In Mario-games liep je altijd van links naar rechts, maar Miyamoto had warme herinneringen aan zijn jeugd in het Japanse berggebied, waar hij soms verstopte paadjes tussen de bosjes verkende. Hij wilde dat gevoel van ontdekking graag in een game stoppen.
 
-https://www.youtube.com/embed/GwKLbjfjpZM
+[Bekijk ingesloten media](https://www.youtube.com/embed/GwKLbjfjpZM)
 
 _Power Unlimited_ was niet de enige die enthousiast was over _Ocarina of Time_. In Nintendo’s thuisland Japan deelde het gerenommeerde tijdschrift _Famitsu_ voor het eerst een perfecte score uit in zijn recensie. IGN en Gamespot, de twee grootste gamewebsites ter wereld, gaven ook de hoogst mogelijke waardering. Vergelijk je recensies uit de jaren 90 met elkaar, dan krijg je een waardering van gemiddeld 9,9. Dat maakt _Ocarina of Time_ de best beoordeelde videogame ooit. In 1998 meer dan logisch: het was een van de mooiste games uit zijn tijd. Achter iedere boom, gebarsten muur of verdacht rotsblok kon een geheim schuilgaan. Daardoor voelde Hyrule groter dan het technisch gezien was.
 
@@ -47,8 +47,8 @@ _Ocarina_ was niet alleen uitzonderlijk goed. Het verscheen precies op het momen
 >
 > **Recensie Voorzichtig gesleuteld, uitstekend resultaat**
 >
-> **The Legend of Zelda: Ocarina of Time
-> **Voor Nintendo Switch 2
+> **The Legend of Zelda: Ocarina of Time**
+> Voor Nintendo Switch 2
 > Nintendo
 >
 > Beoordeling: ★★★★★
