@@ -144,11 +144,13 @@
   {{- end -}}
 
 
-  <!-- Favicons -->
-  <link rel="shortcut icon" href="{{ .Site.Params.favicon | relURL }}favicon.ico" type="image/x-icon" />
-  <link rel="apple-touch-icon" sizes="180x180" href="{{ .Site.Params.favicon | relURL }}apple-touch-icon.png" />
-  <link rel="icon" type="image/png" sizes="32x32" href="{{ .Site.Params.favicon | relURL }}favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="{{ .Site.Params.favicon | relURL }}favicon-16x16.png" />
+  <!-- Favicons, met een versie uit de inhoud van favicon.ico: browsers en Cloudflare
+       bewaren favicons lang, zo halen ze een nieuw icoon meteen op. -->
+  {{- $faviconVersion := substr (os.ReadFile "static/favicon.ico" | md5) 0 8 }}
+  <link rel="shortcut icon" href="{{ .Site.Params.favicon | relURL }}favicon.ico?v={{ $faviconVersion }}" type="image/x-icon" />
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ .Site.Params.favicon | relURL }}apple-touch-icon.png?v={{ $faviconVersion }}" />
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ .Site.Params.favicon | relURL }}favicon-32x32.png?v={{ $faviconVersion }}" />
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ .Site.Params.favicon | relURL }}favicon-16x16.png?v={{ $faviconVersion }}" />
 
   <link rel="canonical" href="{{ .Permalink }}" />
   <!-- License -->
