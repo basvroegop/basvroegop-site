@@ -61,7 +61,7 @@ timeout = "120s"
 [params]
   title = "Bastiaan Vroegop"
   author = "Bastiaan Vroegop"
-  description = "Ik ben onderzoeksjournalist bij Dagblad van het Noorden en Leeuwarder Courant. Daarnaast schrijf ik over videogames voor NRC Handelsblad, Unpause en Kidsweek. Eerder maakte ik verhalen voor o.a. NU.nl, AD, Gamer.nl, Power Unlimited en Bright."
+  description = "Onderzoeksjournalist Dagblad van het Noorden en Leeuwarder Courant. Games bij NRC, Unpause en Kidsweek."
   profilePicture = "images/profile.webp"
   images = ["images/profile.webp"]
   mainSections = ["post"]
