@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "author": "Bas Vroegop <bas@vroeg.app>",
-  "homepage": "https://basvroegop.nl",
+  "homepage": "https://bas.frl",
   "scripts": {
     "build": "./build.sh",
     "import:publications": "node scripts/import-publications.mjs",

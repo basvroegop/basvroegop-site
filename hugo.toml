@@ -1,6 +1,7 @@
-# basvroegop.nl: Hugo met het Anatole-thema. De map content/ is ook de Obsidian-map;
+# bas.frl: Hugo met het Anatole-thema. De map content/ is ook de Obsidian-map;
 # de artikelen blijven gewone Obsidian-markdown en worden hier alleen anders gelezen.
-baseURL = "https://basvroegop.nl/"
+# Het oude domein basvroegop.nl stuurt bij Cloudflare met behoud van pad door naar bas.frl.
+baseURL = "https://bas.frl/"
 title = "Bastiaan Vroegop"
 theme = "anatole"
 defaultContentLanguage = "nl"
