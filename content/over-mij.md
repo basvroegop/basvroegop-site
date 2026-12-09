@@ -15,4 +15,4 @@ Hallo! Ik ben Bastiaan Vroegop, onderzoeksjournalist bij Dagblad van het Noorden
 
 Ik ben één van de hosts van gamepodcast [Spelkost](https://spelkost.nl/) en medeoprichter van [Unpause](https://unpause.nl), een gamejournalistiek platform gefinancierd door lezers.
 
-Werkgerelateerde vragen of verzoekjes? Je kunt dan het beste even [mailen](mailto:mail@bas.frl). 
+Werkgerelateerde vragen of verzoekjes? Je kunt dan het beste even [mailen](mailto:website@bas.frl). 
